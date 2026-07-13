@@ -235,7 +235,8 @@ PORT=5000
 NODE_ENV=production
 
 # Database - MongoDB Atlas (from Step 2.2)
-MONGO_URI=mongodb+srv://basketshop_admin:YOUR_PASSWORD@cluster0.xxxxx.mongodb.net/basketshop?retryWrites=true&w=majority
+# Replace this with your own Atlas connection string from MongoDB Atlas
+MONGO_URI=mongodb+srv://<username>:<password>@<cluster-url>/basketshop?retryWrites=true&w=majority
 
 # JWT Secret - Use generated strong secret from Step 2.1
 JWT_SECRET=your_64_character_random_string_here

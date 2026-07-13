@@ -282,7 +282,8 @@ Create `backend/.env.production` (LOCAL ONLY - don't commit!):
 ```env
 PORT=5000
 NODE_ENV=production
-MONGO_URI=mongodb+srv://username:password@cluster.xxxxx.mongodb.net/basketshop
+# Replace with your own MongoDB Atlas connection string
+MONGO_URI=mongodb+srv://<username>:<password>@<cluster-url>/basketshop?retryWrites=true&w=majority
 JWT_SECRET=your_64_char_random_string_from_step1
 FRONTEND_URL=https://yourapp.vercel.app
 ```
